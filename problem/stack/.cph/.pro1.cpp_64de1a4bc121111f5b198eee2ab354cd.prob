@@ -1,0 +1,1 @@
+{"name":"Local: pro1","url":"c:\\Users\\user\\OneDrive\\Documents\\Cpc\\problem\\stake\\pro1.cpp","tests":[{"id":1767792938188,"input":"3 9\n0 0 1\n0 0 2\n0 0 3\n0 2 4\n0 2 5\n1 0\n1 2\n2 0\n1 0","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\user\\OneDrive\\Documents\\Cpc\\problem\\stake\\pro1.cpp","group":"local","local":true}
